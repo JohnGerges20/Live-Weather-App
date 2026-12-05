@@ -4,14 +4,18 @@ A Flutter application that displays live weather information for five different 
 
 ## 📱 Screenshots
 
-### 1. Loading State
-![Loading State](Image/Loading.png)
-
-### 2. Weather Data
-![Weather Data](Image/Weather%20Data.png)
-
-### 3. Error State
-![Error State](Image/Error.png)
+<table>
+  <tr>
+    <td align="center"><b>Loading State</b></td>
+    <td align="center"><b>Weather Data</b></td>
+    <td align="center"><b>Error State</b></td>
+  </tr>
+  <tr>
+    <td><img src="Image/Loading.png" width="220" /></td>
+    <td><img src="Image/Weather%20Data.png" width="220" /></td>
+    <td><img src="Image/Error.png" width="220" /></td>
+  </tr>
+</table>
 
 ## ✨ Features
 
